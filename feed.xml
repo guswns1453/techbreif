@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0">
+  <channel>
+    <title>a16z News (Today Only)</title>
+    <link>https://a16z.com/news-content/</link>
+    <description>a16z News — 오늘자만 포함</description>
+    <docs>http://www.rssboard.org/rss-specification</docs>
+    <generator>python-feedgen</generator>
+    <language>ko</language>
+    <lastBuildDate>Mon, 29 Sep 2025 09:24:38 +0000</lastBuildDate>
+    <item>
+      <title>America Cannot Lose the Robotics Race</title>
+      <link>https://a16z.com/america-cannot-lose-the-robotics-race/</link>
+      <description>링크</description>
+      <guid isPermaLink="false">https://a16z.com/america-cannot-lose-the-robotics-race/</guid>
+      <pubDate>Fri, 26 Sep 2025 00:00:00 +0000</pubDate>
+    </item>
+  </channel>
+</rss>
